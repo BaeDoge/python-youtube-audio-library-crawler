@@ -16,6 +16,12 @@ The application can use a local music collection and selected external catalogs,
 - Export a merged audio file, track timeline, and attribution information
 - Use either the desktop menu or CLI
 
+## Workflow
+
+![Music Library mix workflow](docs/diagrams/music-mix-pipeline.svg)
+
+The library separates track discovery and metadata from playlist editing and audio rendering. The final output includes the mix, track-level timeline, and licence attribution where required.
+
 ## Technology
 
 - Python 3.11+
