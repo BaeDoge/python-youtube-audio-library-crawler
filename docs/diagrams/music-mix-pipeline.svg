@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+<title id="title">Music Library curation and mix pipeline</title><desc id="desc">Local and catalog music metadata is curated into an editable playlist, then rendered to a target duration with FFmpeg.</desc>
+<defs><marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L11 6L1 11Z" fill="#64748b"/></marker>
+<style>text{font-family:Inter,Arial,sans-serif;fill:#172033}.h{font-size:28px;font-weight:750}.sub{font-size:16px;fill:#64748b}.t{font-size:18px;font-weight:700}.d{font-size:15px;fill:#64748b}.num{font-size:14px;font-weight:800;fill:#fff}.k{font-size:13px;font-weight:800;letter-spacing:1.4px;fill:#2563eb}.card{fill:#fff;stroke:#dbe3ef;stroke-width:2}.blue{fill:#eff6ff;stroke:#93c5fd;stroke-width:2}.green{fill:#ecfdf5;stroke:#86efac;stroke-width:2}.arrow{stroke:#64748b;stroke-width:4;fill:none;marker-end:url(#arr)}</style></defs>
+<rect width="1600" height="560" rx="26" fill="#f7f9fc"/>
+<text x="58" y="65" class="k">PROJECT WORKFLOW</text><text x="58" y="110" class="h">Music Library curation and mix pipeline</text><text x="58" y="145" class="sub">Local and catalog music metadata is curated into an editable playlist, then rendered to a target duration with FFmpeg.</text>
+
+    <rect x="48" y="205" width="270" height="250" rx="18" class="blue"/>
+    <circle cx="82" cy="243" r="17" fill="#2563eb"/><text x="82" y="249" text-anchor="middle" class="num">1</text>
+    <text x="70" y="291" class="t">Build library</text>
+    <text x="70" y="331" class="d">Local audio files</text><text x="70" y="361" class="d">Jamendo / Openverse</text><text x="70" y="391" class="d">Optional YouTube source</text>
+    <path d="M318 330H341" class="arrow"/>
+  
+    <rect x="356" y="205" width="270" height="250" rx="18" class="card"/>
+    <circle cx="390" cy="243" r="17" fill="#2563eb"/><text x="390" y="249" text-anchor="middle" class="num">2</text>
+    <text x="378" y="291" class="t">Organise tracks</text>
+    <text x="378" y="331" class="d">Genre and mood</text><text x="378" y="361" class="d">Instrument and vocals</text><text x="378" y="391" class="d">Licence metadata</text>
+    <path d="M626 330H649" class="arrow"/>
+  
+    <rect x="664" y="205" width="270" height="250" rx="18" class="card"/>
+    <circle cx="698" cy="243" r="17" fill="#2563eb"/><text x="698" y="249" text-anchor="middle" class="num">3</text>
+    <text x="686" y="291" class="t">Plan playlist</text>
+    <text x="686" y="331" class="d">Target duration</text><text x="686" y="361" class="d">Add / remove tracks</text><text x="686" y="391" class="d">Reorder selection</text>
+    <path d="M934 330H957" class="arrow"/>
+  
+    <rect x="972" y="205" width="270" height="250" rx="18" class="card"/>
+    <circle cx="1006" cy="243" r="17" fill="#2563eb"/><text x="1006" y="249" text-anchor="middle" class="num">4</text>
+    <text x="994" y="291" class="t">Render mix</text>
+    <text x="994" y="331" class="d">Crossfade transitions</text><text x="994" y="361" class="d">Trim final track</text><text x="994" y="391" class="d">FFmpeg output</text>
+    <path d="M1242 330H1265" class="arrow"/>
+  
+    <rect x="1280" y="205" width="270" height="250" rx="18" class="green"/>
+    <circle cx="1314" cy="243" r="17" fill="#2563eb"/><text x="1314" y="249" text-anchor="middle" class="num">5</text>
+    <text x="1302" y="291" class="t">Export</text>
+    <text x="1302" y="331" class="d">Combined audio</text><text x="1302" y="361" class="d">Track timeline</text><text x="1302" y="391" class="d">Attribution details</text>
+    
+  
+<rect x="48" y="492" width="1490" height="42" rx="12" fill="#172033"/><text x="72" y="519" font-size="15" fill="#e2e8f0">Review the current licence and source terms for every track before publishing or monetising a video.</text>
+</svg>
