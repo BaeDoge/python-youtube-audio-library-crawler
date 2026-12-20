@@ -1,3 +1,5 @@
+[한국어 문서](README.ko.md)
+
 # Music Library
 
 A Python desktop and command-line tool for organising music and creating background-music mixes that fit a target video duration.
