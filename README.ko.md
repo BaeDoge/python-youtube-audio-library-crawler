@@ -45,7 +45,11 @@ cd python-youtube-audio-library-crawler
 uv sync
 ~~~
 
-YouTube Audio Library 제공자를 사용하려면 선택적 의존성을 설치하고, 프로젝트 설정에 따라 로그인된 Chrome 세션을 준비해야 합니다.
+YouTube Audio Library 제공자를 사용하려면 다음 명령으로 선택적 의존성을 설치하고, 프로젝트 설정에 따라 로그인된 Chrome 세션을 준비해야 합니다.
+
+~~~bash
+uv sync --extra youtube
+~~~
 
 ## 데스크톱 메뉴 실행
 
